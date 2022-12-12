@@ -1,5 +1,5 @@
 ### URL
-movies/movieprovider/<int:movie_id>
+movies/movieprovider/{movie_id}
 
 ### RESPONSE BODY
 ```
